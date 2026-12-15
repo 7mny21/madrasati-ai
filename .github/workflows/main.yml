@@ -1,0 +1,16 @@
+name: Daily Study Assistant
+
+on:
+  schedule:
+    - cron: '0 21 * * *'
+  workflow_dispatch:
+
+jobs:
+  daily-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start daily task
+        run: |
+          echo "Daily study assistant started"
+          echo "Checking scheduled study tasks"
+          date -u
